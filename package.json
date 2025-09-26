@@ -1,19 +1,19 @@
 {
   "name": "hardhat-project",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
     "@nomiclabs/hardhat-ethers": "^2.2.3",
     "@types/sinon-chai": "^3.2.12",
+    "dotenv": "^17.2.2",
     "ethereum-waffle": "^4.0.10",
-    "ethers": "^5.7.2",
-    "hardhat": "^2.22.4"
+    "ethers": "^5.8.0",
+    "hardhat": "^2.26.3"
   },
   "dependencies": {
     "@nomicfoundation/hardhat-verify": "^2.0.7",
     "@nomiclabs/hardhat-waffle": "^2.0.6",
     "@nomiclabs/hardhat-web3": "^2.0.0",
     "@openzeppelin/contracts": "^5.0.2",
-    "axios": "^1.7.7",
-    "dotenv": "^16.4.5"
+    "axios": "^1.7.7"
   }
 }
